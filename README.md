@@ -1,4 +1,4 @@
-##**Seja bem-vindo ao meu GitHub**!
+# **Seja bem-vindo ao meu GitHub**!
 
 Olá, meu nome é **Matheus Bicev**, sou estudante do curso técnico em **Desenvolvimento de Sistemas** do 3º ano do Ensino Médio.
 
