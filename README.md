@@ -13,4 +13,4 @@ Aqui você vai encontrar códigos desenvolvidos na escola, listas de exercícios
 * Experiência: Python
 * Aprendendo atualmente: C# e JavaScript
 
-"Minhas Habilidades" (https://skillicons.dev/icons?i=python,cs,js)
+![Minhas Habilidades](https://skillicons.dev/icons?i=python,cs,js)
