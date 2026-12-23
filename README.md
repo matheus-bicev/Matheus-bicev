@@ -1,16 +1,16 @@
-## Hi there 👋
+## Seja bem-vindo ao meu GitHub!
 
-<!--
-**matheus-bicev/Matheus-bicev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Olá meu nome e Matheus Bicev, sou estudante do curso desenvolvimento de sistemas do 3 ano do ensino médio
 
-Here are some ideas to get you started:
+Aqui você vai encontrar códigos desenvolvidos na escola, listas de exercícios e projetos próprios.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🎓 **Formação:** Atualmente estou no **3º ano do Ensino Médio Técnico** na **Escola Estadual Professor Pedro Fonseca**, cursando **Desenvolvimento de Sistemas**.
+
+---
+
+### 💻 Linguagens e Tecnologias
+
+* **Experiência:** Python
+* **Aprendendo atualmente:** C# e JavaScript
+
+![Minhas Habilidades](https://skillicons.dev)
